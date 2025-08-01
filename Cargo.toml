@@ -1,0 +1,32 @@
+[package]
+name = "facet-cbor"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/maximebedard/facet-cbor"
+description = "CBOR serialization and deserialization for Facet types"
+keywords = [
+    "cbor",
+    "serialization",
+    "deserialization",
+    "reflection",
+    "facet",
+]
+categories = ["encoding", "parsing", "data-structures"]
+
+[dependencies]
+facet-core = { version = "0.28.0" }
+facet-reflect = { version = "0.28.0" }
+log = "0.4.27"
+facet-serialize = { version = "0.28.0" }
+half = { version = "2.6" }
+
+[dev-dependencies]
+facet = { version = "0.28.0" }
+facet-testhelpers = { version = "0.28.0" }
+serde_cbor = { version = "0.10" }
+eyre = "0.6.12"
+serde = { version = "1.0", features = ["derive"] }
+hex = { version = "0.4" }
+bytes = { version = "1" }
